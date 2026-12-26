@@ -1,0 +1,17 @@
+{
+  "enabledPlugins": {
+    "sdd-engineering@ai-marketplace-example": true,
+    "engineering-paved-path@ai-marketplace-example": true,
+    "research-tools@ai-marketplace-example": true,
+    "architecture-review@ai-marketplace-example": true
+  },
+  "extraKnownMarketplaces": {
+    "ai-marketplace-example": {
+      "source": {
+        "source": "github",
+        "repo": "Ale0078/ai-marketplace-example",
+        "ref": "stable"
+      }
+    }
+  }
+}
