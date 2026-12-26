@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A test project for trying out a Claude Code plugin marketplace.">
+  <title>Marketplace Receiver Example</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f7f5;
+      --text: #1d2521;
+      --muted: #59645e;
+      --line: #d5dbd7;
+      --accent: #17694a;
+      --code-bg: #e8ece9;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141917;
+        --text: #e6ebe8;
+        --muted: #9ca8a1;
+        --line: #303a35;
+        --accent: #6fcba3;
+        --code-bg: #202825;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 1.0625rem/1.6 system-ui, sans-serif;
+    }
+
+    main {
+      max-width: 42rem;
+      margin: 0 auto;
+      padding: clamp(2.5rem, 9vw, 6rem) 1.25rem;
+    }
+
+    h1 {
+      margin: 0 0 1rem;
+      font-size: clamp(2rem, 7vw, 3rem);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      text-wrap: balance;
+    }
+
+    h2 {
+      margin: 0 0 0.75rem;
+      font-size: 1.25rem;
+    }
+
+    p { margin: 0 0 1rem; }
+
+    .intro {
+      color: var(--muted);
+      font-size: 1.2rem;
+    }
+
+    section {
+      margin-top: 2.5rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--line);
+    }
+
+    ol {
+      margin: 0;
+      padding-left: 1.4rem;
+    }
+
+    li + li { margin-top: 1rem; }
+    li::marker { color: var(--accent); font-weight: 600; }
+
+    code {
+      padding: 0.1em 0.35em;
+      border-radius: 4px;
+      background: var(--code-bg);
+      font: 0.9em ui-monospace, Menlo, Consolas, monospace;
+      overflow-wrap: anywhere;
+    }
+
+    li > code {
+      display: block;
+      margin-top: 0.4rem;
+      padding: 0.65rem 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Marketplace Receiver Example</h1>
+    <p class="intro">This project exists only to test a marketplace of Claude Code plugins. It is not a real product.</p>
+
+    <section>
+      <h2>What this repo is for</h2>
+      <p>This repo is the receiving side: the marketplace is connected here, and its plugins are installed and tried out in a safe place before they are used in real projects.</p>
+      <p>This page is the whole app. It gives the plugins a small, simple project to work on.</p>
+    </section>
+
+    <section>
+      <h2>How to test a plugin</h2>
+      <ol>
+        <li>Open Claude Code in this repo and connect the marketplace.
+          <code>/plugin marketplace add &lt;owner&gt;/&lt;repo&gt;</code>
+        </li>
+        <li>Install a plugin from it.
+          <code>/plugin install &lt;plugin&gt;@&lt;marketplace&gt;</code>
+        </li>
+        <li>Use the plugin on this project and check that it does what you expect.</li>
+      </ol>
+    </section>
+  </main>
+</body>
+</html>
