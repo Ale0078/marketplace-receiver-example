@@ -9,7 +9,8 @@
     "ai-marketplace-example": {
       "source": {
         "source": "github",
-        "repo": "Ale0078/ai-marketplace-example"
+        "repo": "Ale0078/ai-marketplace-example",
+        "ref": "stable"
       }
     }
   }
